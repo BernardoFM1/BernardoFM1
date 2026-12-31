@@ -1,5 +1,5 @@
 <h1 align="center">Bernardo Fernando</h1>
-<p align="center"><b>Backend Developer | C# · ASP.NET Core · Python</b></p>
+<p align="center"><b>Backend Developer | C# · ASP.NET Core </b></p>
 
 ## About me
 

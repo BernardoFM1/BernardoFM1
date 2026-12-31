@@ -9,7 +9,7 @@ I'm looking for a Backend Developer internship or junior role.
 
 ## Featured projects
 
-### [E-commerce API](https://github.com/BernardoFM1/EcommerceWithAI)
+### [E-commerce API](https://github.com/BernardoFM1/API_CATALOGO)
 Order and stock API that prevents two buyers from getting the last unit, using an atomic conditional update inside a transaction. Covered by an integration test against a real PostgreSQL container.
 
 `C#` `ASP.NET Core` `PostgreSQL` `Docker`

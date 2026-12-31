@@ -24,6 +24,11 @@ WhatsApp customer service bot that answers about price and availability based on
 
 `Python` `FastAPI` `LangChain` `Evolution API` `Redis` `ChromaDB` `PostgreSQL` `Docker`
 
+### [Portfolio](https://github.com/BernardoFM1/Portfolio-BernardoFM)
+Bilingual portfolio (PT/EN) whose project list is synced from my public repositories by a C# tool running on GitHub Actions. [Live site](https://bernardofm.dev/)
+
+`Angular` `TypeScript` `C#` `.NET 8` `GitHub Actions` `Vitest` `Vercel`
+
 ## Tech stack
 
 **Backend**
@@ -41,7 +46,7 @@ WhatsApp customer service bot that answers about price and availability based on
 **Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css" alt="TypeScript, JavaScript, HTML, CSS" />
+  <img src="https://skillicons.dev/icons?i=ts,js,angular,html,css" alt="TypeScript, JavaScript, Angular, HTML, CSS" />
 </p>
 
 **Tools**
